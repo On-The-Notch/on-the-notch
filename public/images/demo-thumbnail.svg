@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect width="1280" height="720" fill="#0f1117"/>
+  <circle cx="640" cy="300" r="70" fill="none" stroke="#E5A93C" stroke-width="6"/>
+  <path d="M620 265 L675 300 L620 335 Z" fill="#E5A93C"/>
+  <text x="640" y="470" text-anchor="middle" font-family="Arial, sans-serif" font-size="56" font-weight="700" fill="#ffffff">On The Notch<tspan fill="#E5A93C">.</tspan></text>
+  <text x="640" y="530" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" fill="#A1A1AA">Miniature de démonstration</text>
+</svg>
